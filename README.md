@@ -25,10 +25,12 @@ A Windows editor for **Aurora** (Xbox 360 RGH/JTAG dashboard) skin packages (`.x
 ## Quick start
 
 1. Run `AuroraSkinStudio.exe` and click **Open skin** (or drag the `.xzp` onto the window).
-2. The **Home** page asks *"What do you want to change?"* — click a card: Backgrounds, Music, Colors, Name & preview, Loading screen, Buttons & controls, Icons, Fonts, Game case art / shape, Screens & layout, Check for problems.
+2. The **Home** page asks *"What do you want to change?"* — click a card: Backgrounds, Music, Colors, Name & preview, Loading screen, Buttons & controls, Icons, Fonts, Game case art / shape, Screens & layout, Check for problems, etc.
 3. Every page has a blue tip at the top saying what to do, and one bold main button (usually **Replace…**). You can also drag pictures or music from Explorer onto a page.
 4. Click **Save** (Ctrl+S — it turns bold as **Save \*** when you have unsaved changes). The first save keeps a `yourskin.xzp.bak` copy of the original.
 5. Copy the `.xzp` back into Aurora's `Skins` folder on the console and pick it in **Aurora → Settings → Skins**.
+
+**Startup popup:** some skins show their own message a few seconds after Aurora starts (often made to look like an "Achievement unlocked" toast). When a skin has one, the Home page shows a **Startup popup** card: change its text, replace or add its pictures, pick or mute its sound, move it to another corner, or switch it off — no animation editing needed.
 
 Everything can be undone with Ctrl+Z. **Home** (toolbar, Ctrl+H, or the top of the left panel) brings you back to the cards. The tips can be switched off in **View → Show help tips**. Power users: the left panel lists every part of the skin, and the **All files** tab shows the real folders (with search).
 
@@ -51,9 +53,7 @@ Everything can be undone with Ctrl+Z. **Home** (toolbar, Ctrl+H, or the top of t
 * OBJ import: name the materials/groups `CaseTexture` and `CoverTexture` (as exported). Up to 65 535 vertices.
 * Aurora's stock `segoe*_r.ttf` files are stripped Xbox fonts that Windows can't load; the font preview uses the installed Segoe UI instead. Your own TTFs preview as-is.
 
-
 ## Credits
 
 * XUI base class definitions (`XuiElements.xml`) come from [XUIHelper](https://github.com/SGCSam/XUIHelper) by SGCSam (GPLv3, see `LICENSE-XUIHelper.txt`); Aurora class definitions (`AuroraElements.xml`) from Team Phoenix's AuroraElements XUI extension. Because of the GPLv3 data file, distribute modified builds under GPLv3-compatible terms.
 * StbImageSharp / StbImageWriteSharp (public domain / MIT), NAudio (MIT).
-
