@@ -1,0 +1,7 @@
+{
+  "icon": "png/logo.png",
+  "banner": "png/logo.png",
+  "requirements": ["Windows PC"],
+  "featured": false,
+  "download": ".exe"
+}
